@@ -7,7 +7,7 @@ const merge = (model, version) => {
         configuration: {
             renderMarkdown: true
         },
-        contributors: [{ 'name': 'Imported from TM-BOM' }],
+        contributors: [{ 'name': 'Imported from TML' }],
         diagrams: allDiagrams,
         diagramTop: allDiagrams.length,
         reviewer: '',
