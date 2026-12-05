@@ -87,6 +87,8 @@
     "qs": "6.16.0",
     "serialize-javascript": "^7.0.5",
     "diff": ">=7.0.0",
-    "ip-address": ">=10.7.2"
+    "ip-address": ">=10.7.2",
+    "@cyclonedx/cyclonedx-library": ">=10.5.1",
+    "cross-spawn": ">=7.1.2"
   }
 }
