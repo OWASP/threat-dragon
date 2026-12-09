@@ -84,14 +84,6 @@ export function getMenuTemplate () {
                             click () {
                                 printModel('PDF');
                             }
-                        },
-                        {
-                            label: messages[language].forms.exportOtm,
-                            enabled: false
-                        },
-                        {
-                            label: messages[language].forms.exportTd,
-                            enabled: false
                         }
                     ]
                 },
