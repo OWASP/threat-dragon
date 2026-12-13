@@ -12,6 +12,8 @@
 
 # OWASP Threat Dragon
 
+## Note that Threat Dragon is not participating in Google Summer of Code (GSoC) 2027
+
 [OWASP][owasp] [Threat Dragon][project] is a free, open-source, cross-platform threat modeling application.
 It is used to draw threat modeling diagrams and to list threats for elements in the diagram.
 [Mike Goodwin](https://github.com/mike-goodwin) created Threat Dragon as an open source community project
