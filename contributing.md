@@ -1,6 +1,6 @@
 # Contributing to OWASP Threat Dragon
 
-## Note that Threat Dragon is not participating in Google Summer of Code (GSoC) 2027
+## Note: Threat Dragon is not participating in Google Summer of Code (GSoC) 2027
 
 Threat Dragon is a community project and new contributors are always welcome
 
