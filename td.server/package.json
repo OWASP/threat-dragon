@@ -63,7 +63,7 @@
     "@babel/plugin-transform-runtime": "^7.29.7",
     "@babel/preset-env": "^7.29.7",
     "@babel/register": "^7.29.7",
-    "@cyclonedx/cyclonedx-npm": "^6.0.1",
+    "@cyclonedx/cyclonedx-npm": "^7.0.1",
     "chai": "^4.5.0",
     "chai-as-promised": "^7.1.2",
     "cross-env": "^7.0.3",
@@ -87,6 +87,8 @@
     "qs": "6.16.0",
     "serialize-javascript": "^7.0.5",
     "diff": ">=7.0.0",
-    "ip-address": ">=10.7.2"
+    "ip-address": ">=10.7.2",
+    "@cyclonedx/cyclonedx-library": ">=10.5.1",
+    "cross-spawn": ">=7.1.2"
   }
 }
